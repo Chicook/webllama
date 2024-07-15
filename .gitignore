@@ -120,7 +120,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -176,3 +175,5 @@ venv*/
 
 # TESTS
 tests/demonstrations
+config.bat
+node_modules
